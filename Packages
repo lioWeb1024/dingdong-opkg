@@ -1,5 +1,5 @@
 Package: device-wan
-Version: 1.0.0-19
+Version: 1.0.0-20
 Architecture: all
 Maintainer: DingDong Listener
 Section: net
@@ -9,10 +9,10 @@ Conflicts: dingdong-wan
 Replaces: dingdong-wan
 Description: 勾选设备整机走 WAN；手机/平板默认走本地，白名单域名走公司 VPN（不影响电脑原分流）。
 Installed-Size: 60
-Filename: device-wan_1.0.0-19_all.ipk
-Size: 8742
-SHA256sum: 62a668c65bd5876c6c79d5388a16cd755a7e7143cb82bf79ca4c85c1e4391a23
-MD5Sum: 607deb2daf8f87d8200e1a157809cd90
+Filename: device-wan_1.0.0-20_all.ipk
+Size: 8856
+SHA256sum: 908b50ccd664498aa3ab0cdbf80a7e63ee7523cdf64cc2315834fb54ba456d0a
+MD5Sum: bbe863c5bf92b51b7fd3bd4224952425
 
 Package: dingdong-listener
 Version: 2.2.4-36
