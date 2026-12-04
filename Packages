@@ -15,7 +15,7 @@ SHA256sum: 749316c8b1cd326b731d21fad1ec3d890011a331876576c40584e0a84a64c0d3
 MD5Sum: cee1c9fd602b0d7288d3cd45345daf4b
 
 Package: dingdong-listener
-Version: 2.2.4-48
+Version: 2.2.4-49
 Architecture: all
 Maintainer: DingDong Listener
 Section: net
@@ -27,10 +27,10 @@ Provides: sing-box-router, node, dingdong-node-runtime
 Description: DingDong listener, OpenVPN OTP manager, Tailscale guard,
  sing-box split routing, private runtime dependency, public rule sets and LuCI page.
 Installed-Size: 3208
-Filename: dingdong-listener_2.2.4-48_all.ipk
-Size: 1158172
-SHA256sum: 8f6e078502f10e744550b3c331230fcbab150e07ee1033a782461c4f88716c20
-MD5Sum: 358694875456ae2eba6be562782e53c2
+Filename: dingdong-listener_2.2.4-49_all.ipk
+Size: 1157726
+SHA256sum: c5bd5366ee56ca02da932527eda58b5f9bf07ce22fff8c65ada67e2a9e5612a9
+MD5Sum: de6c23fd09bfb92cc7a175fe3a2576da
 
 Package: dingdong-runtime
 Version: 1.0.0-1
