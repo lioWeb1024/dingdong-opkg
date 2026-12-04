@@ -1,21 +1,21 @@
 Package: device-wan
-Version: 1.0.0-22
+Version: 1.0.0-23
 Architecture: all
 Maintainer: DingDong Listener
 Section: net
 Priority: optional
-Depends: luci-base, iptables, ip-full, jsonfilter, ipset
+Depends: luci-base, iptables, ip-full, jsonfilter
 Conflicts: dingdong-wan
 Replaces: dingdong-wan
-Description: 勾选设备整机走 WAN；手机/平板默认绕过 sing-box，白名单域名走公司 VPN（不影响电脑原分流）。
-Installed-Size: 68
-Filename: device-wan_1.0.0-22_all.ipk
-Size: 9639
-SHA256sum: 12a807fab36914801bf66a878d139a8792b7c8bd8bd6453199c133261255eeba
-MD5Sum: 2102c1b636e2190230f51fe29a55ab16
+Description: 选择哪些局域网设备直接走 WAN。勾选的设备不进入 sing-box。
+Installed-Size: 48
+Filename: device-wan_1.0.0-23_all.ipk
+Size: 6952
+SHA256sum: 749316c8b1cd326b731d21fad1ec3d890011a331876576c40584e0a84a64c0d3
+MD5Sum: cee1c9fd602b0d7288d3cd45345daf4b
 
 Package: dingdong-listener
-Version: 2.2.4-41
+Version: 2.2.4-42
 Architecture: all
 Maintainer: DingDong Listener
 Section: net
@@ -26,11 +26,11 @@ Replaces: sing-box-router, node, dingdong-node-runtime
 Provides: sing-box-router, node, dingdong-node-runtime
 Description: DingDong listener, OpenVPN OTP manager, Tailscale guard,
  sing-box split routing, private runtime dependency, public rule sets and LuCI page.
-Installed-Size: 3236
-Filename: dingdong-listener_2.2.4-41_all.ipk
-Size: 1105893
-SHA256sum: fdd2eca2391fea1b9b59511a9efe2b664414199f0efb69c990ce3906f2e1754f
-MD5Sum: 91f1593a416404c559bebc33fedefea0
+Installed-Size: 2656
+Filename: dingdong-listener_2.2.4-42_all.ipk
+Size: 652889
+SHA256sum: 3033bb7a94c6f6db3a4000376dbf988bf67afa18c06381801ceb1f6309a8d093
+MD5Sum: 9217180a99719ef60f67afb91b903efc
 
 Package: dingdong-runtime
 Version: 1.0.0-1
